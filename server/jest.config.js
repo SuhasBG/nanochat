@@ -1,0 +1,8 @@
+module.exports = {
+  testEnvironment: 'node',
+  testTimeout: 15000,
+  testMatch: ['**/tests/**/*.test.js'],
+  verbose: true,
+  forceExit: true,
+  detectOpenHandles: true,
+};
